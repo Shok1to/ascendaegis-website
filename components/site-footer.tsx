@@ -3,21 +3,21 @@ import { ShieldLogo } from "@/components/shield-logo"
 
 const footerNav = [
   {
-    heading: "Platform",
+    heading: "Products",
     links: [
-      { href: "/sleep-tool", label: "Sleep Tool" },
-      { href: "/security-compliance", label: "Security & Compliance" },
+      { href: "/sleep-tool", label: "Aegis Sleep Tool" },
       { href: "/clinical-validation", label: "Clinical Validation" },
+      { href: "/soc", label: "Aegis SOC" },
+      { href: "/security-compliance", label: "Security & Compliance" },
     ],
   },
   {
     heading: "Company",
     links: [
-      { href: "/our-solution", label: "Our Solution" },
+      { href: "/vision", label: "Vision" },
       { href: "/for-clinics", label: "For Clinics" },
       { href: "/investors", label: "Investors" },
-      { href: "/team", label: "Team" },
-      { href: "/for-clinics#contact", label: "Contact" },
+      { href: "/#contact", label: "Contact" },
     ],
   },
 ]
@@ -28,13 +28,13 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <Link href="/" className="flex items-center gap-2.5 text-primary">
+            <Link href="/" className="inline-flex">
               <ShieldLogo />
-              <span className="sr-only">Ascend Aegis</span>
             </Link>
             <p className="mt-4 max-w-sm text-pretty text-sm leading-relaxed text-muted-foreground">
-              Regulatory-compliant AI for clinical automation. Starting with
-              sleep, scaling across the medical landscape.
+              AI agents that keep watch. Aegis builds agentic AI for
+              high-stakes work, starting with sleep medicine and security
+              operations.
             </p>
             <address className="mt-5 text-sm not-italic leading-relaxed text-muted-foreground">
               Ascend Aegis Corporation

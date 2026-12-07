@@ -246,9 +246,9 @@ export default function JoeyBermudezPage() {
                 </div>
 
                 <div className="pt-4">
-                  <Button variant="outline" render={<Link href="/team" />}>
+                  <Button variant="outline" render={<Link href="/" />}>
                     <ArrowLeft className="h-4 w-4" />
-                    Back to Team
+                    Back to Home
                   </Button>
                 </div>
               </Reveal>

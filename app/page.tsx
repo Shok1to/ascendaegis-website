@@ -3,7 +3,7 @@ import { SiteFooter } from "@/components/site-footer"
 import { Hero } from "@/components/sections/hero"
 import { Bottleneck } from "@/components/sections/bottleneck"
 import { RealTime } from "@/components/sections/real-time"
-import { IntegrationPipeline } from "@/components/sections/integration-pipeline"
+import { Products } from "@/components/sections/products"
 import { Vision } from "@/components/sections/vision"
 import { Partnership } from "@/components/sections/partnership"
 import { FAQ } from "@/components/sections/faq"
@@ -15,9 +15,9 @@ export default function HomePage() {
       <SiteHeader />
       <main className="flex-1">
         <Hero />
+        <Products />
         <Bottleneck />
         <RealTime />
-        <IntegrationPipeline />
         <Vision />
         <Partnership />
         <FAQ />
