@@ -9,13 +9,14 @@ export function Partnership() {
         <Reveal className="max-w-2xl">
           <p className="eyebrow text-accent">Security and certification</p>
           <h2 className="mt-4 text-balance text-3xl font-semibold tracking-tight text-foreground sm:text-4xl">
-            A secured environment, and a path to our own certification
+            Security is the job, not an add-on
           </h2>
           <p className="mt-5 text-pretty text-lg leading-relaxed text-muted-foreground">
-            Aegis runs in a secured, SOC-certified hosting environment. Aegis
-            is also working toward its own SOC 2 and ISO 27001
-            certification, and toward Health Canada and FDA requirements for
-            the Sleep Tool.
+            We build a security operations product, so we hold ourselves to
+            the same standard. Aegis runs in a secured, SOC-certified
+            hosting environment, and is working toward its own SOC 2 and ISO
+            27001 certification, and toward Health Canada and FDA
+            requirements for the Sleep Tool.
           </p>
           <p className="mt-5">
             <Link

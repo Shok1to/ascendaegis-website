@@ -3,11 +3,15 @@ import { Reveal } from "@/components/parallax"
 const faqs = [
   {
     q: "What does Ascend Aegis do?",
-    a: "Ascend Aegis Corporation, based in Toronto, builds AI for medical diagnostics. Its first product, the Aegis Sleep Tool, scores overnight sleep studies and prepares a draft report for a physician to review. The product is in validation with Canadian sleep clinics.",
+    a: "Ascend Aegis Corporation, based in Toronto, is an agentic AI company. Its agents do the long first pass on high-stakes work and a person makes the decision. Its first product, the Aegis Sleep Tool, scores overnight sleep studies and is in validation with Canadian sleep clinics. Its second product, Aegis SOC, is an agentic security operations centre and is running in the Aegis lab.",
   },
   {
-    q: "What is the difference between generative and agentic AI in diagnostics?",
-    a: "Generative AI writes and summarises, for example a draft report or a plain-language summary. Agentic AI carries a task through several steps, for example checking a recording for quality problems, running the analysis and routing the result to the right person. In Aegis systems a clinician reviews and signs off on every result.",
+    q: "What is the difference between generative and agentic AI?",
+    a: "Generative AI writes and summarises, for example a draft sleep report or an incident summary. Agentic AI carries a task through several steps, for example checking a recording for quality problems and scoring it, or gathering context on a security alert and proposing a response. In Aegis products a qualified person reviews and approves every result.",
+  },
+  {
+    q: "What is Aegis SOC?",
+    a: "Aegis SOC is an agentic security operations centre (SOC). Agents triage alerts, investigate cases, run threat hunts, and draft detections, response plans and reports. Any response action waits for an analyst to approve it, and every agent step is written to an audit log. It is running in our lab and we are looking for design partners.",
   },
   {
     q: "Which medical fields does Aegis work in?",
@@ -23,7 +27,7 @@ const faqs = [
   },
   {
     q: "How do I contact Aegis?",
-    a: "For general enquiries, email info@aaegis-ai.com. For technical questions about the Sleep Tool, security or validation, email technical@aaegis-ai.com.",
+    a: "For general enquiries, email info@aaegis-ai.com. For technical questions about either product, security or validation, email technical@aaegis-ai.com.",
   },
 ]
 

@@ -5,7 +5,7 @@ import { ParallaxLayer, Reveal } from "@/components/parallax"
 const principles = [
   {
     title: "Edge computing.",
-    body: "Analysis runs close to where the data is created, such as inside the clinic, and not only in a remote data centre.",
+    body: "Agents run close to where the data is created, such as inside a clinic or a customer network, and not only in a remote data centre.",
   },
   {
     title: "Mesh networking.",
@@ -30,8 +30,10 @@ export function Vision() {
               Built to keep working when networks and conditions fail
             </h2>
             <p className="mt-5 text-pretty text-lg leading-relaxed text-primary-foreground/85">
-              Many medical AI tools depend on a constant connection to one
-              central server. Aegis is designed around two ideas instead.
+              Many AI tools depend on a constant connection to one central
+              server. Aegis agents are designed around two ideas instead, so
+              they can keep watch in a clinic or on a network when the
+              connection is poor.
             </p>
             <ul className="mt-6 space-y-3">
               {principles.map((item) => (

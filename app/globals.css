@@ -24,6 +24,11 @@
   --color-accent: var(--accent);
   --color-accent-foreground: var(--accent-foreground);
   --color-destructive: var(--destructive);
+  --color-signal: var(--signal);
+  --color-sleep: var(--sleep);
+  --color-sleep-soft: var(--sleep-soft);
+  --color-soc: var(--soc);
+  --color-soc-soft: var(--soc-soft);
   --color-border: var(--border);
   --color-input: var(--input);
   --color-ring: var(--ring);
@@ -39,34 +44,43 @@
   --radius: 0.5rem;
 
   /* Neutrals */
-  --background: oklch(0.985 0.003 240);
-  --foreground: oklch(0.21 0.04 255);
+  --background: oklch(0.985 0.004 255);
+  --foreground: oklch(0.19 0.035 262);
 
   --card: oklch(1 0 0);
-  --card-foreground: oklch(0.21 0.04 255);
+  --card-foreground: oklch(0.19 0.035 262);
 
   --popover: oklch(1 0 0);
-  --popover-foreground: oklch(0.21 0.04 255);
+  --popover-foreground: oklch(0.19 0.035 262);
 
-  /* Navy brand */
-  --primary: oklch(0.34 0.09 258);
-  --primary-foreground: oklch(0.99 0.005 240);
+  /* Ink: the Aegis brand base */
+  --primary: oklch(0.2 0.045 262);
+  --primary-foreground: oklch(0.985 0.004 255);
 
-  --secondary: oklch(0.96 0.006 245);
-  --secondary-foreground: oklch(0.3 0.06 258);
+  --secondary: oklch(0.955 0.008 255);
+  --secondary-foreground: oklch(0.26 0.05 262);
 
-  --muted: oklch(0.96 0.006 245);
-  --muted-foreground: oklch(0.47 0.03 255);
+  --muted: oklch(0.955 0.008 255);
+  --muted-foreground: oklch(0.47 0.03 260);
 
-  /* Teal accent */
-  --accent: oklch(0.62 0.11 210);
-  --accent-foreground: oklch(0.99 0.005 240);
+  /* Signal blue: taken from the arrows in the Aegis mark */
+  --accent: oklch(0.56 0.15 245);
+  --accent-foreground: oklch(0.99 0.005 255);
+
+  /* Bright signal for use on ink backgrounds */
+  --signal: oklch(0.8 0.12 230);
+
+  /* Product colours */
+  --sleep: oklch(0.56 0.17 288);
+  --sleep-soft: oklch(0.8 0.1 288);
+  --soc: oklch(0.7 0.16 62);
+  --soc-soft: oklch(0.85 0.1 70);
 
   --destructive: oklch(0.577 0.245 27.325);
 
-  --border: oklch(0.9 0.01 250);
-  --input: oklch(0.9 0.01 250);
-  --ring: oklch(0.34 0.09 258);
+  --border: oklch(0.9 0.012 258);
+  --input: oklch(0.9 0.012 258);
+  --ring: oklch(0.56 0.15 245);
 }
 
 @layer base {
@@ -84,5 +98,12 @@
 @layer utilities {
   .eyebrow {
     @apply font-mono text-xs font-medium uppercase tracking-[0.18em];
+  }
+  /* Faint grid used behind ink sections */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, oklch(1 0 0 / 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, oklch(1 0 0 / 0.06) 1px, transparent 1px);
+    background-size: 48px 48px;
   }
 }

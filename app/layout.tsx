@@ -12,15 +12,15 @@ const geistMono = Geist_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Ascend Aegis',
+  title: 'Ascend Aegis | AI agents that keep watch',
   description:
-    'Ascend Aegis builds generative and agentic AI for medical diagnostics, starting with sleep medicine. Edge and mesh architecture, SOC-certified hosting, Toronto.',
+    'Ascend Aegis is an agentic AI company in Toronto. Its agents do the long first pass on high-stakes work, and a person makes the decision. Products: the Aegis Sleep Tool for sleep studies and Aegis SOC, an agentic security operations centre.',
   generator: 'v0.app',
 }
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#1f2a52',
+  themeColor: '#0f1830',
 }
 
 export default function RootLayout({

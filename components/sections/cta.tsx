@@ -5,7 +5,7 @@ import { Reveal } from "@/components/parallax"
 
 export function CTA() {
   return (
-    <section className="bg-primary text-primary-foreground">
+    <section id="contact" className="scroll-mt-16 border-t border-primary-foreground/10 bg-primary text-primary-foreground">
       <div className="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28">
         <Reveal className="grid items-center gap-10 lg:grid-cols-2">
           <div>
@@ -13,9 +13,9 @@ export function CTA() {
               Talk to Aegis
             </h2>
             <p className="mt-5 max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
-              Clinics, clinical partners, investors and collaborators can
-              write to us directly. For technical questions about the Sleep
-              Tool, use technical@aaegis-ai.com.
+              Sleep clinics, security teams looking to become design partners
+              for Aegis SOC, investors and collaborators can write to us
+              directly. For technical questions, use technical@aaegis-ai.com.
             </p>
           </div>
           <div className="flex flex-col items-start gap-4 lg:items-end">
