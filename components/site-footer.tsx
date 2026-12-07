@@ -28,8 +28,9 @@ export function SiteFooter() {
       <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 lg:px-8">
         <div className="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
           <div className="lg:col-span-2">
-            <Link href="/" className="inline-flex">
+            <Link href="/" className="flex items-center gap-2.5 text-primary">
               <ShieldLogo />
+              <span className="sr-only">Ascend Aegis</span>
             </Link>
             <p className="mt-4 max-w-sm text-pretty text-sm leading-relaxed text-muted-foreground">
               AI agents that keep watch. Aegis builds agentic AI for

@@ -2,7 +2,6 @@ import Link from "next/link"
 import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { ParallaxLayer, Reveal } from "@/components/parallax"
-import { AegisMark } from "@/components/shield-logo"
 
 const facts = [
   { label: "Company", value: "Ascend Aegis Corporation, Toronto" },
@@ -33,7 +32,6 @@ export function Hero() {
         className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,oklch(0.56_0.15_245/0.35),transparent_55%)]"
         aria-hidden="true"
       />
-      <AegisMark className="pointer-events-none absolute -right-24 -bottom-24 h-[28rem] w-[28rem] text-primary-foreground opacity-[0.07] lg:right-10" />
 
       <div className="relative mx-auto max-w-6xl px-4 py-24 sm:px-6 sm:py-32 lg:px-8 lg:py-40">
         <div className="grid items-start gap-12 lg:grid-cols-[1fr_340px]">
@@ -49,7 +47,7 @@ export function Hero() {
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
               Our AI agents handle complex analysis, surface critical
               insights and support human experts across high-stakes
-              environments &mdash; from healthcare diagnostics to
+              environments, from healthcare diagnostics to
               cybersecurity operations.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
