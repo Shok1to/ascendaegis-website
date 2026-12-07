@@ -41,14 +41,16 @@ export function Hero() {
             <p className="eyebrow text-signal">
               Ascend Aegis &middot; Agentic AI &middot; Toronto
             </p>
-            <h1 className="mt-6 text-balance text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-7xl">
-              AI agents that keep watch.
+            <h1 className="mt-6 text-balance text-4xl font-semibold leading-[1.05] tracking-tight sm:text-5xl lg:text-6xl">
+              Purpose-built AI.
+              <br />
+              Powerful possibilities.
             </h1>
             <p className="mt-6 max-w-2xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
-              Aegis builds AI agents for work where a missed signal is
-              costly. The agents do the long, careful first pass, such as
-              scoring a night of sleep or investigating a security alert.
-              A human expert reviews it and makes the call.
+              Our AI agents handle complex analysis, surface critical
+              insights and support human experts across high-stakes
+              environments &mdash; from healthcare diagnostics to
+              cybersecurity operations.
             </p>
             <div className="mt-9 flex flex-col gap-3 sm:flex-row">
               <Button
